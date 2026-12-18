@@ -160,5 +160,4 @@ Escape the farm by finding the barn exit!
 ---
 
 ## Authors
-
-Spring 2026, Group 4: Nathan Omana, Nima Salehirad, Joshua Tan, Ken Tran, Simon Fraser University
+Nathan Omana, Nima Salehirad, Joshua Tan, Ken Tran
